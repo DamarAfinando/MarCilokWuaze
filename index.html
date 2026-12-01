@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MarCilok — cilok rumahan dengan pilihan rasa yang cocok menemani waktu santai.">
+  <title>MarCilok | Cilok Rumahan, Bikin Nagih!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Gelasio:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="MarCilok, beranda">
+        <img src="images/logo-marcilok.jpeg" alt="Logo MarCilok">
+        <span class="brand-copy"><strong>MarCilok</strong><small>Cilok Rumahan, Bikin Nagih!</small></span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Buka navigasi">
+      <label class="menu-button" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="cara-pesan.html">Cara Pesan</a>
+        <a href="artikel.html">Artikel</a>
+      </nav>
+      <button type="button" class="nav-cta cart-trigger" aria-label="Buka keranjang pesanan"><svg class="cart-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cart-label">Keranjang</span><span class="cart-count" hidden>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Camilan rumahan penuh rasa</span>
+          <h1>Cilok Rumahan,<br><em>Bikin Nagih!</em></h1>
+          <p class="hero-description">Kenyal, gurih, dan punya pilihan rasa untuk menemani waktu santai. Temukan camilan favoritmu bersama MarCilok.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="menu.html">Jelajahi Menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="tentang.html">Kenali MarCilok <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-mark">✳</span><span>Dibuat dengan nuansa rumahan,<br>untuk momen yang lebih menyenangkan.</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="images/banner.jpeg" alt="Kolase sajian cilok MarCilok">
+          </div>
+          <div class="image-caption"><span class="caption-line"></span><span>Hangat • Kenyal • Menggugah selera</span></div>
+          <span class="hero-stamp" aria-hidden="true">RASA<br>RUMAHAN</span>
+        </div>
+      </div>
+      <div class="hero-bottom-rule"></div>
+    </section>
+
+    <section class="section favorites-section">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div>
+            <span class="eyebrow">Pilihan yang selalu dirindukan</span>
+            <h2>Cilok Favorit <em>Hari Ini</em></h2>
+          </div>
+          <a class="text-link desktop-link" href="menu.html">Lihat semua menu <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="favorite-layout">
+          <article class="favorite-feature">
+            <img src="images/cilok-mercon.jpeg" alt="Sajian cilok dengan saus dan bumbu">
+            <div class="favorite-overlay">
+              <span class="pill-light">Favorit MarCilok</span>
+              <h3>Setiap gigitan<br>punya cerita.</h3>
+              <a href="menu.html" class="light-link">Temukan rasa favoritmu <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <div class="favorite-aside">
+            <div class="aside-copy">
+              <span class="small-kicker">Dari dapur rumahan</span>
+              <h3>Sederhana,<br>hangat, dan nikmat.</h3>
+              <p>Camilan yang pas untuk menemani jeda di tengah aktivitas.</p>
+            </div>
+            <img src="images/cilok-teman-aktivitas.jpeg" alt="Cilok rumahan MarCilok tersaji">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="container promo-grid">
+        <article class="promo-card promo-kenyal">
+          <div class="promo-content">
+            <span class="promo-label">Dibuat untuk dinikmati</span>
+            <h2>Kenyalnya<br><em>Bikin Rindu!</em></h2>
+            <p>Tekstur kenyal dan rasa gurih untuk menemani waktu santaimu.</p>
+            <a href="menu.html" class="promo-link">Kenali pilihan kami <span aria-hidden="true">→</span></a>
+          </div>
+          <img src="images/cilok-isi-keju.jpeg" alt="Sajian cilok MarCilok">
+        </article>
+        <article class="promo-card promo-rasa">
+          <div class="promo-content">
+            <span class="promo-label">Pilih sesuai seleramu</span>
+            <h2>Pedas atau<br><em>Gurih?</em></h2>
+            <p>Empat varian rasa dengan karakter yang berbeda.</p>
+            <a href="menu.html" class="promo-link">Lihat varian rasa <span aria-hidden="true">→</span></a>
+          </div>
+          <img src="images/cilok-pedas.jpeg" alt="Pilihan rasa cilok MarCilok">
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-preview">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow">Dibuat untuk berbagai selera</span>
+          <h2>Kenali Varian <em>MarCilok</em></h2>
+          <p>Mulai dari rasa klasik hingga pilihan pedas yang lebih berani.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="images/menu-original.jpg" alt="Cilok Original dengan saus kacang" loading="lazy"><span class="product-number">01</span></div>
+            <div class="product-info"><span class="product-type">Si klasik</span><h3>Cilok Original</h3><p>Rasa klasik dengan sajian saus kacang yang gurih dan akrab di lidah.</p><a href="menu.html" aria-label="Lihat Cilok Original di halaman menu">Lihat menu <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="images/menu-pedas.jpg" alt="Cilok Pedas dengan saus chili oil" loading="lazy"><span class="product-number">02</span></div>
+            <div class="product-info"><span class="product-type">Sensasi pedas</span><h3>Cilok Pedas</h3><p>Sentuhan chili oil dengan rasa pedas gurih dan tampilan saus mengilap.</p><a href="menu.html" aria-label="Lihat Cilok Pedas di halaman menu">Lihat menu <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="images/menu-isi-keju.jpg" alt="Cilok Isi Keju dengan lelehan keju" loading="lazy"><span class="product-number">03</span></div>
+            <div class="product-info"><span class="product-type">Gurih istimewa</span><h3>Cilok Isi Keju</h3><p>Perpaduan cilok kenyal dengan isian keju yang gurih di bagian dalam.</p><a href="menu.html" aria-label="Lihat Cilok Isi Keju di halaman menu">Lihat menu <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="images/menu-mercon.jpg" alt="Cilok Mercon dengan saus cabai pekat" loading="lazy"><span class="product-number">04</span></div>
+            <div class="product-info"><span class="product-type">Level berani</span><h3>Cilok Mercon</h3><p>Karakter pedas lebih kuat dengan saus merah pekat dan potongan cabai.</p><a href="menu.html" aria-label="Lihat Cilok Mercon di halaman menu">Lihat menu <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <div class="center-action"><a class="button button-outline" href="menu.html">Jelajahi Semua Menu <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="section video-section" id="video-cilok">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow">Tonton dulu</span>
+          <h2>Serunya Menikmati <em>Cilok</em></h2>
+          <p>Lihat bagaimana food vlogger favorit menikmati cilok yang kenyal dan gurih.</p>
+        </div>
+        <!-- data-youtube-id: ID video YouTube. data-start / data-end: detik awal & akhir bagian yang diputar
+             (mis. menit 2:35 = 155). Kosongkan keduanya untuk memutar video penuh. -->
+        <div class="video-frame" id="video-frame" data-youtube-id="NBfp4tj9gck" data-start="" data-end="">
+          <div class="video-poster"><strong>Video segera hadir</strong><span class="video-sub">Video food vlogger akan ditampilkan di sini.</span></div>
+        </div>
+        <p class="video-credit" id="video-credit" hidden>Video milik kreator aslinya, ditayangkan lewat pemutar resmi YouTube.</p>
+      </div>
+    </section>
+
+    <section class="benefits-section">
+      <div class="container">
+        <div class="benefits-heading">
+          <span class="eyebrow eyebrow-light">Mengapa MarCilok?</span>
+          <h2>Teman kecil untuk<br><em>momen yang berarti.</em></h2>
+          <p>Lebih dari sekadar camilan, MarCilok hadir untuk membuat waktu santaimu terasa lebih istimewa.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-item"><span class="benefit-icon">↗</span><h3>Pesan dengan Mudah</h3><p>Alur pemesanan yang sederhana agar kamu bisa menikmati MarCilok dengan praktis.</p></article>
+          <article class="benefit-item"><span class="benefit-icon">✳</span><h3>Cita Rasa Rumahan</h3><p>Kenikmatan camilan dengan nuansa rasa rumahan yang akrab dan nyaman.</p></article>
+          <article class="benefit-item"><span class="benefit-icon">◌</span><h3>Banyak Pilihan Rasa</h3><p>Empat varian yang bisa dipilih sesuai selera, dari gurih hingga pedas.</p></article>
+          <article class="benefit-item"><span class="benefit-icon">♡</span><h3>Camilan Teman Santai</h3><p>Cocok menemani waktu istirahat, belajar, maupun berkumpul bersama.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="index.html">
+          <img src="images/logo-marcilok.jpeg" alt="Logo MarCilok">
+          <span class="brand-copy"><strong>MarCilok</strong><small>Cilok Rumahan, Bikin Nagih!</small></span>
+        </a>
+        <p>Camilan rumahan dengan tekstur kenyal, rasa gurih, dan pilihan varian untuk menemani momen santaimu.</p>
+      </div>
+      <div class="footer-column"><h3>Tautan Cepat</h3><a href="index.html">Beranda</a><a href="menu.html">Menu</a><a href="tentang.html">Tentang Kami</a><a href="artikel.html">Artikel</a></div>
+      <div class="footer-column"><h3>Informasi</h3><a href="cara-pesan.html">Cara Pesan</a><a href="artikel.html">Cerita & Artikel</a><a href="tentang.html">Kenali MarCilok</a></div>
+      <div class="footer-column"><h3>Hubungi Kami</h3><p>Informasi pemesanan dan kanal komunikasi akan dicantumkan di halaman Cara Pesan setelah detailnya dikonfirmasi.</p><a class="footer-contact-link" href="cara-pesan.html">Lihat Cara Pesan <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> MarCilok. Semua hak dilindungi.</span><span>Cilok Rumahan, Bikin Nagih!</span></div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+<script>
+(function () {
+  var frame = document.getElementById('video-frame');
+  if (!frame) return;
+  var id = (frame.getAttribute('data-youtube-id') || '').trim();
+  if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;          /* belum diisi: tampilan "segera hadir" tetap */
+  var start = parseInt(frame.getAttribute('data-start') || '0', 10) || 0;
+  var end = parseInt(frame.getAttribute('data-end') || '0', 10) || 0;
+  document.getElementById('video-credit').hidden = false;
+  frame.innerHTML = '<button type="button" class="video-poster" aria-label="Putar video">' +
+    '<span class="video-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>' +
+    '<strong>Putar video</strong><span class="video-sub">Klik untuk menonton</span></button>';
+  frame.querySelector('button').addEventListener('click', function () {
+    /* View-only: tanpa fullscreen, tanpa video terkait, tanpa pop-up/tautan keluar (sandbox tanpa allow-popups) */
+    var src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&fs=0&iv_load_policy=3&disablekb=1&playsinline=1' + (start ? '&start=' + start : '') + (end > start ? '&end=' + end : '');
+    var f = document.createElement('iframe');
+    f.src = src; f.title = 'Video food vlogger menikmati cilok';
+    f.setAttribute('allow', 'autoplay; encrypted-media');
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation');
+    f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    f.setAttribute('loading', 'lazy');
+    frame.innerHTML = ''; frame.appendChild(f);
+  });
+})();
+</script>
+<script src="cart.js" defer></script>
+</body>
+</html>

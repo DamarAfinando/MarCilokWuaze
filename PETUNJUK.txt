@@ -1,0 +1,24 @@
+MARCILOK — WEBSITE NATURAL & CALM
+
+Isi folder:
+- index.html       : Beranda (versi yang sudah disetujui)
+- menu.html        : Halaman Menu
+- tentang.html     : Halaman Tentang Kami
+- cara-pesan.html  : Halaman Cara Pesan
+- artikel.html     : Halaman Artikel
+- faq.html         : Halaman FAQ
+- style.css        : CSS bersama untuk seluruh halaman
+- images/          : tempat menyimpan seluruh aset gambar
+
+PENTING:
+1. Salin folder images dari proyek lama ke folder ini. Jangan ubah nama file gambar.
+2. Pastikan gambar logo, produk, dan gambar artikel yang dirujuk HTML tersedia di images/.
+3. Gambar artikel menggunakan nama file yang sudah ditentukan pada brief proyek:
+   Cilok-2.jpg
+   Cilok_goang_khas_tasikmalaya_versi_cilok_uwais,_makanan_tradisional_jawa_barat.jpg
+   Cilok.jpg
+   Cilok_Plasa_Matahari_Jember.jpg
+   Cilok_Jajanan_Khas_Bandung.jpg
+4. Nomor WhatsApp, harga, jam operasional, dan detail pengiriman yang belum dikonfirmasi tidak ditampilkan.
+5. Buka index.html dengan VS Code + Live Server untuk memeriksa halaman.
+6. Seluruh halaman memakai style.css yang sama agar warna, header, navigasi, dan footer konsisten.
